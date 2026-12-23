@@ -1,0 +1,23 @@
+{
+  "v": 3,
+  "binding": "key",
+  "keyId": "c3aa7af9b43419371db7e1382a01b6ba",
+  "kdf": {
+    "name": "PBKDF2-SHA256",
+    "hash": "SHA-256",
+    "iterations": 600000,
+    "keyLength": 256,
+    "saltLength": 16
+  },
+  "generatedAt": "2026-12-21T06:09:50.849Z",
+  "entries": [
+    {
+      "verifier": "2b1e3360551abcfc274d6dbb498f3738af4c0d0380bb911b9769aba1780f5f47",
+      "salt": "LSEivHCT33DDsaybmdG01Q==",
+      "outer": {
+        "iv": "eoRRmgR+V2BiK9U3",
+        "ct": "GwAbhHLufcWGr5Xu/Rpt/s6xEj6KuIH7moKLuETokCzQp6DPv9MbWOwB8Rb0AY3cbXiYHl3rhO3U+hcqEnDXON+bpDd4Vwad//ZTqvt7rQYlw8eSeu8cLMlPIX0ATepn7V0Muu5L+KkUPrAr"
+      }
+    }
+  ]
+}
